@@ -1,0 +1,11 @@
+ { 
+  "schemaVersion": 1,
+  "name": "CreakTok-Resources",
+  "updatedAt": "2026-12-04T14:54:35.241429Z",
+  "modules": [
+    {
+      "id": "dev.moduled.creak_tok",
+      "name": "Hide ads",
+      "description": "Filters TikTok ad posts and search ad cards from model lists and disables known splash, search and commerce ad flags. Uses the host's explicit ad markers; does not detect sponsorships spoken inside videos. Requires compatible host models and a working hook backend.",
+      "manifestUrl": "https://github.com/tim5hill3-web/creaktok-module/blob/main/module.json"
+    }
